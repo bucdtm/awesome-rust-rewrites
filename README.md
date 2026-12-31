@@ -176,6 +176,7 @@ Replacing slow interpreted build tools, linters, and package managers with nativ
 | [**watchexec**](https://github.com/watchexec/watchexec) | `nodemon` / `entr` | Executes commands automatically in response to file system modifications. |
 | [**tokei**](https://github.com/XAMPPRocky/tokei) | `cloc` | Rapidly counts files, lines of code, comments, and blanks across dozens of languages. |
 | [**hyperfine**](https://github.com/sharkdp/hyperfine) | `time` | Command-line benchmarking tool with statistical analysis, warmup runs, and Markdown/JSON export. |
+| [**fast-artifact**](https://github.com/zipline-ci/fast-artifact) | `actions/upload-artifact` / `actions/download-artifact` | Drop-in replacements for GitHub's artifact actions with parallel transfers, for Linux and macOS runners. |
 
 ---
 
